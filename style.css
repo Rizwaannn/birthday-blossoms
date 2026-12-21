@@ -27,14 +27,21 @@ body {
 
 .flower {
   position: absolute;
-  font-size: 2rem;
-  opacity: 0.45;
+  opacity: 0.8;
   animation: float 6s ease-in-out infinite;
+}
+
+.daisy-icon {
+  width: 42px;
+  height: 42px;
+  vertical-align: middle;
+  filter: drop-shadow(0 3px 4px rgba(80, 90, 60, 0.12));
 }
 
 .flower-one {
   top: 12%;
   left: 12%;
+  transform: rotate(-15deg);
 }
 
 .flower-two {
@@ -184,7 +191,10 @@ body {
 }
 
 .card-flowers {
-  font-size: 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
   margin-bottom: 18px;
 }
 
@@ -246,11 +256,11 @@ h1 {
     transform: scale(0.9) translateY(-7px);
   }
 
-  .flower {
-    font-size: 1.5rem;
+  .daisy-icon {
+    width: 34px;
+    height: 34px;
   }
 }
-
 
 /* Envelope opening animation */
 .envelope.open .envelope-flap {
@@ -300,4 +310,3 @@ h1 {
     transform: scale(1) translateY(0);
   }
 }
-
